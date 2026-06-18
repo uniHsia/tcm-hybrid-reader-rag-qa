@@ -1,0 +1,38 @@
+{
+  "medium": {
+    "sample_count": 1062,
+    "EM": 0.0,
+    "normalized_EM": 0.0,
+    "contains_match": 0.6742,
+    "character_precision": 0.791346,
+    "character_recall": 0.211137,
+    "character_F1": 0.318496,
+    "average_confidence": 0.053188,
+    "average_expected_length": 40.574388,
+    "average_prediction_length": 8.947269
+  },
+  "long": {
+    "sample_count": 214,
+    "EM": 0.0,
+    "normalized_EM": 0.0,
+    "contains_match": 0.742991,
+    "character_precision": 0.864513,
+    "character_recall": 0.068926,
+    "character_F1": 0.125156,
+    "average_confidence": 0.031818,
+    "average_expected_length": 141.88785,
+    "average_prediction_length": 8.906542
+  },
+  "short": {
+    "sample_count": 567,
+    "EM": 0.333333,
+    "normalized_EM": 0.368607,
+    "contains_match": 0.825397,
+    "character_precision": 0.81924,
+    "character_recall": 0.729052,
+    "character_F1": 0.737612,
+    "average_confidence": 0.299062,
+    "average_expected_length": 11.382716,
+    "average_prediction_length": 9.029982
+  }
+}

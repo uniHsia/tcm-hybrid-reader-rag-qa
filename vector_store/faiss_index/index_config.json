@@ -1,0 +1,14 @@
+{
+  "embedding_model": "BAAI/bge-small-zh-v1.5",
+  "dimension": 512,
+  "document_count": 35666,
+  "metric": "cosine_similarity",
+  "normalize_embeddings": true,
+  "build_parameters": {
+    "chunk_size": 500,
+    "chunk_overlap": 100,
+    "raw_dir": "E:\\hsia_file\\dsx\\week16实训1\\tcm_rag_qa\\data\\raw",
+    "processed_path": "E:\\hsia_file\\dsx\\week16实训1\\tcm_rag_qa\\data\\processed\\documents.json"
+  },
+  "built_at": "2026-06-15T15:05:18.947652+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "sample_count": 1052,
+  "EM": 0.153042,
+  "normalized_EM": 0.170152,
+  "contains_match": 0.750951,
+  "gold_in_prediction_rate": 0.23289,
+  "prediction_in_gold_rate": 0.6673,
+  "character_precision": 0.811479,
+  "character_recall": 0.442075,
+  "character_F1": 0.504675,
+  "average_length_ratio": 0.59846,
+  "average_latency_seconds": 0.077622,
+  "model_dir": "models\\qa_reader",
+  "test_file": "data\\reader_short\\test.json",
+  "normalization": "NFKC + lower + remove Chinese/English punctuation and whitespace"
+}

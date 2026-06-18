@@ -1,0 +1,25 @@
+{
+  "repo_id": "wangekxy/classical-tcm-canon",
+  "dataset_url": "https://huggingface.co/datasets/wangekxy/classical-tcm-canon",
+  "downloaded_at": "2026-06-15T02:40:44.020665+00:00",
+  "ship_tier_filter": "all",
+  "document_count": 115,
+  "character_count": 11793795,
+  "work_families": {
+    "伤寒论": 57,
+    "其他经典": 1,
+    "温热/温疫": 8,
+    "温热经纬": 1,
+    "温病(其他)": 1,
+    "温病条辨": 1,
+    "金匮要略": 13,
+    "难经": 6,
+    "黄帝内经": 6,
+    "黄帝内经太素": 1,
+    "黄帝内经灵枢": 3,
+    "黄帝内经素问": 16,
+    "黄帝明堂": 1
+  },
+  "source_revision": "b0d3f91b90554350363e1dd86fba30f0f5d8abfd",
+  "license_note": "Repository metadata declares license=other/proprietary-commercial, while its README states the underlying texts are public-domain. Keep attribution and verify usage requirements before redistribution."
+}

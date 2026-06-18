@@ -1,0 +1,17 @@
+{
+  "raw_sample_count": 18478,
+  "answer_in_context_count": 18458,
+  "matched_answer_start_count": 18458,
+  "filtered_count": 20,
+  "avg_context_length": 358.6066,
+  "avg_answer_length": 47.6684,
+  "train_count": 14768,
+  "dev_count": 1847,
+  "test_count": 1843,
+  "seed": 42,
+  "split_ratio": {
+    "train": 0.8,
+    "dev": 0.1,
+    "test": 0.1
+  }
+}

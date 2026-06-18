@@ -1,0 +1,70 @@
+{
+  "source_dir": "E:\\hsia_file\\dsx\\week16实训1\\tcm_rag_qa\\data\\reader",
+  "output_dir": "E:\\hsia_file\\dsx\\week16实训1\\tcm_rag_qa\\data\\reader_short",
+  "long_output_dir": "E:\\hsia_file\\dsx\\week16实训1\\tcm_rag_qa\\data\\reader_long_or_generative",
+  "min_answer_len": 2,
+  "max_answer_len": 80,
+  "filter_ambiguous": false,
+  "splits": {
+    "train": {
+      "raw": 14768,
+      "short_reader": 8654,
+      "long_or_generative": 6066,
+      "invalid_or_filtered": 48,
+      "ambiguous": 150,
+      "reason_counts": {
+        "short_reader": 8654,
+        "long_or_generative": 6066,
+        "invalid_answer": 48
+      },
+      "question_type_counts": {
+        "short_answer": 7733,
+        "long_explanation": 4771,
+        "medical_safety": 504,
+        "other": 1760
+      }
+    },
+    "dev": {
+      "raw": 1847,
+      "short_reader": 1112,
+      "long_or_generative": 727,
+      "invalid_or_filtered": 8,
+      "ambiguous": 23,
+      "reason_counts": {
+        "long_or_generative": 727,
+        "short_reader": 1112,
+        "invalid_answer": 8
+      },
+      "question_type_counts": {
+        "long_explanation": 555,
+        "short_answer": 999,
+        "medical_safety": 66,
+        "other": 227
+      }
+    },
+    "test": {
+      "raw": 1843,
+      "short_reader": 1052,
+      "long_or_generative": 791,
+      "invalid_or_filtered": 0,
+      "ambiguous": 24,
+      "reason_counts": {
+        "long_or_generative": 791,
+        "short_reader": 1052
+      },
+      "question_type_counts": {
+        "long_explanation": 614,
+        "short_answer": 952,
+        "other": 207,
+        "medical_safety": 70
+      }
+    }
+  },
+  "totals": {
+    "raw": 18458,
+    "short_reader": 10818,
+    "long_or_generative": 7584,
+    "invalid_or_filtered": 56,
+    "ambiguous": 197
+  }
+}

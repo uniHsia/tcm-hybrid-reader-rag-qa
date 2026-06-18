@@ -1,0 +1,50 @@
+{
+  "long_explanation": {
+    "sample_count": 614,
+    "EM": 0.037459,
+    "normalized_EM": 0.039088,
+    "contains_match": 0.693811,
+    "character_precision": 0.788398,
+    "character_recall": 0.256931,
+    "character_F1": 0.345105,
+    "average_confidence": 0.063739,
+    "average_expected_length": 52.757329,
+    "average_prediction_length": 9.166124
+  },
+  "short_answer": {
+    "sample_count": 952,
+    "EM": 0.139706,
+    "normalized_EM": 0.153361,
+    "contains_match": 0.736345,
+    "character_precision": 0.810227,
+    "character_recall": 0.399242,
+    "character_F1": 0.461326,
+    "average_confidence": 0.159911,
+    "average_expected_length": 37.912815,
+    "average_prediction_length": 8.788866
+  },
+  "other": {
+    "sample_count": 207,
+    "EM": 0.135266,
+    "normalized_EM": 0.15942,
+    "contains_match": 0.826087,
+    "character_precision": 0.864574,
+    "character_recall": 0.446348,
+    "character_F1": 0.508298,
+    "average_confidence": 0.162536,
+    "average_expected_length": 39.613527,
+    "average_prediction_length": 9.164251
+  },
+  "medical_safety": {
+    "sample_count": 70,
+    "EM": 0.071429,
+    "normalized_EM": 0.085714,
+    "contains_match": 0.642857,
+    "character_precision": 0.793513,
+    "character_recall": 0.316029,
+    "character_F1": 0.385104,
+    "average_confidence": 0.112094,
+    "average_expected_length": 46.028571,
+    "average_prediction_length": 9.085714
+  }
+}

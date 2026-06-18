@@ -1,0 +1,21 @@
+{
+  "status": "completed",
+  "sample_count": 50,
+  "total_sample_count": 18478,
+  "random_seed": 42,
+  "retrieval": {
+    "Recall@1": 1.0,
+    "Recall@3": 1.0,
+    "Recall@5": 1.0,
+    "MRR": 1.0,
+    "evaluated_count": 50
+  },
+  "answer": {
+    "EM": 0.04,
+    "character_F1": 0.316074,
+    "evaluated_count": 50
+  },
+  "performance": {
+    "average_latency_seconds": 0.01988
+  }
+}

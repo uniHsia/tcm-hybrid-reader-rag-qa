@@ -1,0 +1,26 @@
+{
+  "medium": {
+    "sample_count": 604,
+    "EM": 0.0,
+    "normalized_EM": 0.0,
+    "contains_match": 0.708609,
+    "character_precision": 0.840471,
+    "character_recall": 0.22323,
+    "character_F1": 0.335266,
+    "average_confidence": 0.059686,
+    "average_expected_length": 39.653974,
+    "average_prediction_length": 8.917219
+  },
+  "short": {
+    "sample_count": 448,
+    "EM": 0.345982,
+    "normalized_EM": 0.390625,
+    "contains_match": 0.888393,
+    "character_precision": 0.8502,
+    "character_recall": 0.781474,
+    "character_F1": 0.768198,
+    "average_confidence": 0.29685,
+    "average_expected_length": 10.770089,
+    "average_prediction_length": 8.870536
+  }
+}

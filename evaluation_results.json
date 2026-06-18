@@ -1,0 +1,5 @@
+{
+  "status": "no_samples",
+  "message": "未发现评估样本，已生成人工评估模板",
+  "template": "E:\\hsia_file\\dsx\\week16实训1\\tcm_rag_qa\\data\\qa_samples\\evaluation_template.csv"
+}

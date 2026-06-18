@@ -1,0 +1,16 @@
+{
+  "sample_count": 1052,
+  "EM": 0.145437,
+  "normalized_EM": 0.164449,
+  "contains_match": 0.802281,
+  "gold_in_prediction_rate": 0.240494,
+  "prediction_in_gold_rate": 0.711977,
+  "character_precision": 0.836573,
+  "character_recall": 0.463962,
+  "character_F1": 0.521213,
+  "average_length_ratio": 0.646417,
+  "average_latency_seconds": 0.047185,
+  "model_dir": "models\\qa_reader_macbert_short\\checkpoint-1622",
+  "test_file": "data\\reader_short\\test.json",
+  "normalization": "NFKC + lower + remove Chinese/English punctuation and whitespace"
+}

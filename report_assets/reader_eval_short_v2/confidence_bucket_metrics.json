@@ -1,0 +1,50 @@
+{
+  "confidence >= 0.15": {
+    "sample_count": 325,
+    "EM": 0.406154,
+    "normalized_EM": 0.449231,
+    "contains_match": 0.916923,
+    "character_precision": 0.885821,
+    "character_recall": 0.737695,
+    "character_F1": 0.745868,
+    "average_confidence": 0.477443,
+    "average_expected_length": 15.049231,
+    "average_prediction_length": 8.56
+  },
+  "0.05 <= confidence < 0.15": {
+    "sample_count": 147,
+    "EM": 0.102041,
+    "normalized_EM": 0.102041,
+    "contains_match": 0.829932,
+    "character_precision": 0.83872,
+    "character_recall": 0.495569,
+    "character_F1": 0.550401,
+    "average_confidence": 0.08788,
+    "average_expected_length": 25.136054,
+    "average_prediction_length": 9.938776
+  },
+  "0.01 <= confidence < 0.05": {
+    "sample_count": 192,
+    "EM": 0.026042,
+    "normalized_EM": 0.036458,
+    "contains_match": 0.729167,
+    "character_precision": 0.79994,
+    "character_recall": 0.34132,
+    "character_F1": 0.426064,
+    "average_confidence": 0.024108,
+    "average_expected_length": 33.020833,
+    "average_prediction_length": 10.15625
+  },
+  "confidence < 0.01": {
+    "sample_count": 388,
+    "EM": 0.018041,
+    "normalized_EM": 0.018041,
+    "contains_match": 0.639175,
+    "character_precision": 0.785175,
+    "character_recall": 0.243202,
+    "character_F1": 0.33527,
+    "average_confidence": 0.002465,
+    "average_expected_length": 35.695876,
+    "average_prediction_length": 8.778351
+  }
+}

@@ -1,0 +1,370 @@
+{
+  "load_seconds": 27.936,
+  "questions": [
+    {
+      "question": "四君子汤主要治疗什么证候？",
+      "search_scope": "all",
+      "latency_seconds": 60.0729,
+      "reranker_status": "ready",
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "canon-黄帝内经-0057_chunk_0159",
+          "title": "黄帝内经｜黄帝内经十二经脉秘与应用",
+          "source_type": "classical_tcm",
+          "source": "https://huggingface.co/datasets/wangekxy/classical-tcm-canon#record=canon-黄帝内经-0057",
+          "vector_score": 0.6256547570228577,
+          "bm25_score": 20.01045463829277,
+          "fallback_score": 0.7711321621264239,
+          "reranker_model_score": 0.9065817594528198,
+          "rerank_score": 0.8591744003885813,
+          "content_preview": "出现的现象各人有所不同，医者应根据病因与病证、并结合“四诊”表现来决定其治疗。 凡是医治属情志之内伤疾患、必须以喜、怒、优、思、悲、恐、惊七情为辩证论治依据。例如此病、去迷信于鬼神的作法是无济于事的。由于人患疾病，多是体内阴阳运行失常而形成的，在医治上、可以从明、阳之道的机理来纠正而使之达到平衡。 此病例因悲哀伤中所形成阴气盛阳气衰而致病，阴气者犹如黑夜和阴"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "688_chunk_0001",
+          "title": "中医问答系统",
+          "source_type": "teacher_qa",
+          "source": "中医问答系统.json",
+          "vector_score": null,
+          "bm25_score": 24.45207955661949,
+          "fallback_score": 0.4252879757059162,
+          "reranker_model_score": 0.9735897779464722,
+          "rerank_score": 0.7816841471622776,
+          "content_preview": "本病以调整阴阳为主要原则。证型：痰气郁结证候：精神抑郁，沉默痴呆，表情淡漠，言语无序，时时太息，或喃喃自语，多疑多虑，喜怒无常，不思饮食，秽洁不分；舌红苔腻而白，脉弦滑。治法：疏肝解郁，化痰醒神。代表方：逍遥散合涤痰汤。药物组成：柴胡、白术、芍药、当归、茯苓、制半夏、制南星、橘红、枳实、人参、炙甘草、薄荷、煨姜、石菖蒲、竹茹、大枣。证型：气虚痰结证候：情感淡"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "canon-黄帝内经-0057_chunk_0160",
+          "title": "黄帝内经｜黄帝内经十二经脉秘与应用",
+          "source_type": "classical_tcm",
+          "source": "https://huggingface.co/datasets/wangekxy/classical-tcm-canon#record=canon-黄帝内经-0057",
+          "vector_score": 0.6537435054779053,
+          "bm25_score": null,
+          "fallback_score": 0.45896477082653514,
+          "reranker_model_score": 0.710193932056427,
+          "rerank_score": 0.6222637256259649,
+          "content_preview": "台轨范方》：治面色痿白。言语轻微。四肢无力。脉来虚弱者。若内伤虚热。或饮食难化。须加炮姜。人参、白术、茯苓、甘草各二钱。加姜枣。水煎服。徐灵胎曰；“此补脾之主方。” “君子汤”主治四肢无力、消化不良。贫道认为此方的药物作用主要是补助右侧足太阴脾经的正运功能。属脾土衰弱不足以生肺金而致气虚者宜之。 方中白术为健胃之要药，其性味苦、甘、温，苦能燥湿，温能补牌；甘"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "canon-金匮要略-0050_chunk_0010",
+          "title": "金匮要略｜金匮钩玄｜元·朱震亨",
+          "source_type": "classical_tcm",
+          "source": "https://huggingface.co/datasets/wangekxy/classical-tcm-canon#record=canon-金匮要略-0050",
+          "vector_score": 0.6062368154525757,
+          "bm25_score": 18.89558214130788,
+          "fallback_score": 0.7286957905595204,
+          "reranker_model_score": 0.3819679617881775,
+          "rerank_score": 0.5033227018581475,
+          "content_preview": "气虚，四君子汤；血虚，四物汤；痰多，二陈汤送 下。如热甚者，可用童子小便送下。 大头天行病，东垣有方∶ 羌活酒芩大黄（酒蒸） 冬温为病，非其时而有其气者。冬时君子当闭藏，而反发泄于外。专用补药带表。 又方∶以竹筒两头留节，中作一窍，纳甘草于中，仍以竹木钉闭窍，于大粪缸中浸一月，取出晒干，专治疫毒。 卷第一 疟 属性：（有风、有暑、有食、老疟、疟母、痰病。） "
+        },
+        {
+          "rank": 5,
+          "chunk_id": "16979_chunk_0001",
+          "title": "中医问答系统",
+          "source_type": "teacher_qa",
+          "source": "中医问答系统.json",
+          "vector_score": 0.6583934426307678,
+          "bm25_score": 24.250455976078076,
+          "fallback_score": 0.8473972782599652,
+          "reranker_model_score": 0.2613540589809418,
+          "rerank_score": 0.46646918572859997,
+          "content_preview": "随着4味药物的比例不同，四物汤可以发挥广泛的功能。如重用熟地、当归，轻用川芎，则是一个补血良方；当归、川芎轻用或不用时，可以帮助孕妇保胎；重用当归、川芎，轻用白芍则能治疗月经量少、血淤型闭经等等。此外，四物汤还有很多衍生方，在治疗妇科病方面也功不可没。较著名的有桃红四物汤，是由四物汤加桃仁、红花而成，专治血虚血淤导致的月经过多，还能对付先兆流产、习惯性流产；"
+        }
+      ]
+    },
+    {
+      "question": "什么类型的胆囊结石可不作治疗？",
+      "search_scope": "teacher",
+      "latency_seconds": 42.5926,
+      "reranker_status": "ready",
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "1240_chunk_0001",
+          "title": "中医问答系统",
+          "source_type": "teacher_qa",
+          "source": "中医问答系统.json",
+          "vector_score": 0.741813063621521,
+          "bm25_score": 43.386650945266545,
+          "fallback_score": 0.9372943830538725,
+          "reranker_model_score": 0.9590111970901489,
+          "rerank_score": 0.9514103121774522,
+          "content_preview": "胆石症的治疗应区别不同情况分别处理，无症状胆囊结石可不作治疗，但应定期观察并注意良好的饮食习惯。有症状的胆囊结石仍以胆囊切除术为较安全有效的疗法，此外，尚可采用体外震波碎石。胆管结石宜采用以手术为主的综合治疗。胆石症的家庭治疗可采用以下方法： （1）一般治疗 预防和治疗肠道寄生虫病和肠道感染，以降低胆石症的发病率。胆绞痛发作期应禁食脂肪等食物，采用高碳水化合"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "1228_chunk_0001",
+          "title": "中医问答系统",
+          "source_type": "teacher_qa",
+          "source": "中医问答系统.json",
+          "vector_score": 0.7341287732124329,
+          "bm25_score": 36.47173373578483,
+          "fallback_score": 0.816591079774855,
+          "reranker_model_score": 0.33673205971717834,
+          "rerank_score": 0.5046827167373652,
+          "content_preview": "胆石病又叫胆石症，是指胆管系统（包括胆囊和胆管）的任何部位发生结石的疾病。多见于中年以上的肥胖妇女，近年发病率有上升的趋势。 胆石病临床上一般分为胆总管结石、胆囊结石、肝内胆管结石三类。 胆总管结石的临床症状往往出现于饱餐或进食高月旨肪餐（油腻食物）后3~6小时，或在腹部受到震动（例如在崎岖的山路上骑车或骑马）后发作，主要是胆绞痛。发作时，上腹部或剑突下或者"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "1007_chunk_0001",
+          "title": "中医问答系统",
+          "source_type": "teacher_qa",
+          "source": "中医问答系统.json",
+          "vector_score": 0.6614106297492981,
+          "bm25_score": 43.32779083831074,
+          "fallback_score": 0.8553360136674653,
+          "reranker_model_score": 0.041712693870067596,
+          "rerank_score": 0.32648085579915676,
+          "content_preview": "胆囊位于上腹部，形如一只小酒瓶。当人体向左侧卧时，胆囊“瓶口”朝下方，“瓶底”朝上方。这样，胆囊结石在重力作用下就容易落入“瓶颈部”而发生嵌顿，引起胆绞痛发作。加上夜间病人入睡后，迷走神经张力增强，胆管平滑肌兴奋性增高，胆囊颈管一旦发生痉挛，可使结石嵌顿更严重，疼痛即刻加重且持久。长时间的胆绞痛会引起急性胆囊炎。这是胆结石病人夜间急诊的主要原因之一。可见，胆"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "894_chunk_0001",
+          "title": "中医问答系统",
+          "source_type": "teacher_qa",
+          "source": "中医问答系统.json",
+          "vector_score": 0.676458477973938,
+          "bm25_score": 24.142872841991526,
+          "fallback_score": 0.6969102666099944,
+          "reranker_model_score": 0.11567652225494385,
+          "rerank_score": 0.3191083327792116,
+          "content_preview": "慢性胆囊炎多数会反复急性发作并有可能发生并发症，特别是合并结石者，最好选择胆囊切除术。对诊断未定或仅有消化不良症状且胆囊功能基本正常者，可采用下述方法治疗： （1）一般治疗 饮食以低脂肪、低胆固醇、多维生素、易于消化为原则，勿暴饮暴食，宜戒酒。 （2）利胆药物 利胆醇0.1~0.2克，每日3次；去氢胆酸片0.25克，每日3~4次口服；利胆素0.4克，每日3次"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "10941_chunk_0001",
+          "title": "中医问答系统",
+          "source_type": "teacher_qa",
+          "source": "中医问答系统.json",
+          "vector_score": 0.6936125755310059,
+          "bm25_score": 36.379376806795335,
+          "fallback_score": 0.7997134814130988,
+          "reranker_model_score": 0.032832738012075424,
+          "rerank_score": 0.3012409982024336,
+          "content_preview": "无症状胆结石在所有胆结石患者当中，占到了50%以上。为何有的胆结石就会让患者疼到不想活，而有的胆结石却让患者没有任何感觉呢？疼与不疼取决于什么？栗光明医生说，这主要看结石是不是堵住了胆管。如果结石堵住了胆管，胆汁就会淤积在胆囊当中分泌不出去。造成的后果就是胆囊内压力过高，发生痉挛，胆囊膨胀得像一个水球。而胆囊出于自我保护，又会迫使自己不断收缩，努力排出胆汁。"
+        }
+      ]
+    },
+    {
+      "question": "太阳之为病有哪些主要症状？",
+      "search_scope": "classical",
+      "latency_seconds": 55.1188,
+      "reranker_status": "ready",
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "canon-伤寒论-0025_chunk_0001",
+          "title": "伤寒论｜东汉·张仲景",
+          "source_type": "classical_tcm",
+          "source": "https://huggingface.co/datasets/wangekxy/classical-tcm-canon#record=canon-伤寒论-0025",
+          "vector_score": 0.6882081031799316,
+          "bm25_score": 11.77915137136331,
+          "fallback_score": 0.7704056243190195,
+          "reranker_model_score": 0.8403021097183228,
+          "rerank_score": 0.8158383398285666,
+          "content_preview": "辨太阳病脉证并治上 属性：1．太阳之为病，脉浮、头项强痛而恶寒。 2．太阳病，发热、汗出、恶风、脉缓者，名为中风。 3．太阳病，或已发热，或未发热，必恶寒、体痛、呕逆、脉阴阳俱紧者，名为伤寒。 4．伤寒一日，太阳受之。脉若静者，为不传；颇欲吐，若躁烦，脉数急者，为传也。 5．伤寒二三日，阳明、少阳证不见者，为不传也。 6．太阳病，发热而渴，不恶寒者，为温病。"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "canon-伤寒论-0084_chunk_0477",
+          "title": "伤寒论｜伤寒论集注｜清·张志聪",
+          "source_type": "classical_tcm",
+          "source": "https://huggingface.co/datasets/wangekxy/classical-tcm-canon#record=canon-伤寒论-0084",
+          "vector_score": 0.6793868541717529,
+          "bm25_score": null,
+          "fallback_score": 0.46309694321441597,
+          "reranker_model_score": 0.8674986362457275,
+          "rerank_score": 0.7259580436847686,
+          "content_preview": "气，若发汗，则表愈虚而恶寒甚。邪热在经，加温针，则经愈热而发热甚。数下之，则热随经入里而淋甚失。（眉批：阳热入于阴经，则蒸蒸而发热）辨太阳病脉证篇第一 凡三十三章 太阳之为病，脉浮，头项强痛而恶寒。 巨阳者，诸阳之属也其脉连于风府，故为诸阳主气也。其根起于至阴，从胸膈而外达于肤表。夫邪之中人。必先于皮毛，以及于肌腠络脉，是以首太阳也。阳在外，故脉浮，气伤，故"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "canon-伤寒论-0106_chunk_0001",
+          "title": "伤寒论｜曹氏伤寒金匮发微｜清·曹穎甫",
+          "source_type": "classical_tcm",
+          "source": "https://huggingface.co/datasets/wangekxy/classical-tcm-canon#record=canon-伤寒论-0106",
+          "vector_score": 0.6773746013641357,
+          "bm25_score": null,
+          "fallback_score": 0.4233421607845606,
+          "reranker_model_score": 0.8524021506309509,
+          "rerank_score": 0.7022311541847143,
+          "content_preview": "太阳这为病，脉浮，头项强痛而恶寒。 此节为太阳病总纲，故但言脉浮，而不备言兼见之脉，（兼见之脉，如中风脉浮而必兼缓，伤寒脉浮而必兼紧之类。）盖无论所受何等外邪，始病必在肌表，皆当见此浮脉。不惟合本篇太阳病言之。并该痉湿暍篇太阳病之言也。外邪束于肌表。内部阳气被遏。则上冲头项，于是有头项强痛之证。皮毛肌腠之中，皆有未泄之汗液。从淋巴管输泄而出。医家谓之太阳寒水"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "canon-伤寒论-0085_chunk_0050",
+          "title": "伤寒论｜伤寒论翼｜清·柯琴",
+          "source_type": "classical_tcm",
+          "source": "https://huggingface.co/datasets/wangekxy/classical-tcm-canon#record=canon-伤寒论-0085",
+          "vector_score": 0.7026436924934387,
+          "bm25_score": null,
+          "fallback_score": 0.45062603289175546,
+          "reranker_model_score": 0.7653793096542358,
+          "rerank_score": 0.6552156627873678,
+          "content_preview": "太阳病。如头但痛不及于项，亦非太阳定局。如头项强痛反不恶寒，脉反沉，不可谓非太阳病。或温邪内发，或吐后内烦，或湿流关节，或病关少阴，法当救里者也。因当浮不浮，当恶不恶，故谓之反，所谓看出底板法者以此。前辈以一日太阳，二日阳明，七日复传之说拘之，故至今不识仲景所称之太阳病。 太阳病有身痛、身重、腰痛、骨节疼痛、鼻鸣干呕、呕逆、烦躁、胸满、背强、咳喝、汗出恶风、"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "canon-伤寒论-0084_chunk_0388",
+          "title": "伤寒论｜伤寒论集注｜清·张志聪",
+          "source_type": "classical_tcm",
+          "source": "https://huggingface.co/datasets/wangekxy/classical-tcm-canon#record=canon-伤寒论-0084",
+          "vector_score": 0.6942741274833679,
+          "bm25_score": 9.052652440661557,
+          "fallback_score": 0.7031626712003152,
+          "reranker_model_score": 0.5998991131782532,
+          "rerank_score": 0.6360413584859749,
+          "content_preview": "；至于阳明之为病，曰胃家实，谓阳明主燥热之气也；少阳之为病，曰口苦，咽干，目眩，谓少阳主相火之气也；太阴之为病，曰腹满而吐，谓太阴主湿土之气也；少阴之为病，曰脉微细，但欲寐，谓少阴有标本寒热之气化也；厥阴之为病，曰消渴，气上撞心，心中疼热，谓厥阴从中见少阳之火化也。此皆论六气之化本于司天、在泉、五运六气之旨，未尝论及手足之经脉。即衄热病论，论伤寒之在足经者，"
+        }
+      ]
+    },
+    {
+      "question": "偏头痛的中医病因是什么？",
+      "search_scope": "all",
+      "latency_seconds": 53.6679,
+      "reranker_status": "ready",
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "canon-金匮要略-0043_chunk_0184",
+          "title": "金匮要略｜金匮翼｜清·尤怡",
+          "source_type": "classical_tcm",
+          "source": "https://huggingface.co/datasets/wangekxy/classical-tcm-canon#record=canon-金匮要略-0043",
+          "vector_score": 0.7689346075057983,
+          "bm25_score": 30.092779182377626,
+          "fallback_score": 0.870128595649271,
+          "reranker_model_score": 0.6371594071388245,
+          "rerank_score": 0.7186986231174808,
+          "content_preview": "） 上咀，作一服，水煎食后温服减半，再服愈。 （新定） 人参黄白术（各一钱） 甘草（五分） 当归陈皮（各七分） 升麻（二分） 蔓荆 细茶（各八分） 白芍（一钱） 上作一服水煎。 卷五头痛统论 偏头痛 属性：偏头痛者，由风邪客于阳经，其经偏虚者，邪气凑于一边，痛连额角，久而不已，故谓 之偏头痛也。 王荆公患偏头痛，裕陵传禁中秘方，用生莱菔汁一蚬壳，仰卧注鼻中，"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "canon-金匮要略-0043_chunk_0183",
+          "title": "金匮要略｜金匮翼｜清·尤怡",
+          "source_type": "classical_tcm",
+          "source": "https://huggingface.co/datasets/wangekxy/classical-tcm-canon#record=canon-金匮要略-0043",
+          "vector_score": 0.7079437971115112,
+          "bm25_score": null,
+          "fallback_score": 0.4560706951357997,
+          "reranker_model_score": 0.41835373640060425,
+          "rerank_score": 0.43155467195792263,
+          "content_preview": "） 黄芩（一钱，酒炒） 白芍（一钱，酒炒） 炙草 （三分） 甘菊（七分） 川芎（五分） 卷五头痛统论 气虚头痛 属性：气虚头痛者，清阳气虚，不能上升也。其脉必弦微，其证必倦怠气短，恶风寒，不能食 。 罗太无云∶参谋柏仲实年六十余，二月间患头痛不可忍，邀往视之。其人云，近在燕京 ，患 头昏闷微痛，医作伤寒治之，汗出后，痛转加。复汗解，痛益甚，遂归。每召医用药雷"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "canon-伤寒论-0077_chunk_0031",
+          "title": "伤寒论｜伤寒兼证析义｜清·张倬",
+          "source_type": "classical_tcm",
+          "source": "https://huggingface.co/datasets/wangekxy/classical-tcm-canon#record=canon-伤寒论-0077",
+          "vector_score": 0.6852903962135315,
+          "bm25_score": null,
+          "fallback_score": 0.4381814108246187,
+          "reranker_model_score": 0.39346396923065186,
+          "rerank_score": 0.40911507378854023,
+          "content_preview": "，须防目翳之患肥人湿土盛者，半夏白朮天麻汤，瓜蒂散，清理湿热为要，若两太阳痛连目梢者为血虚，虽宜养血为主然有火则兼清火，有邪则兼散邪，如四物汤加细辛苍耳芽茶，当归补血汤加葱豉姜枣，皆前人已验之良法。 问：一妇素禀羸弱，产育过多，常患头痛，背上畏寒之极，夏月必用绵絮裹首，复衣掩背，初冬伤寒，发热头痛异常，周身痛楚，膝下与手臂皆不温，而手心独热，胸膈无恙，二便如"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "canon-伤寒论-0080_chunk_0148",
+          "title": "伤寒论｜伤寒论纲目｜清·沈金鳌",
+          "source_type": "classical_tcm",
+          "source": "https://huggingface.co/datasets/wangekxy/classical-tcm-canon#record=canon-伤寒论-0080",
+          "vector_score": 0.7013576030731201,
+          "bm25_score": null,
+          "fallback_score": 0.44111227852479623,
+          "reranker_model_score": 0.3382306694984436,
+          "rerank_score": 0.374239232657667,
+          "content_preview": "也。伤寒头痛者。太阳专主也。故阳明少阳亦有头痛。不若太阳专主也。盖太阳为病属表。而头痛专为主表症。虽有风寒之不同。必待发散而后已。 李杲曰。太阳膀胱脉浮紧。直至寸口。所以头痛者。头与寸口。俱高之分也。盖厥阴与督脉会于巅。逆太阳之经。上而不得下。故壅滞为头痛于上也。左手浮弦。胸中痛也。沉弦。背痛也。右手浮弦亦然。头痛者。木也。最高之分。惟风可到。风则温也。治以"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "canon-伤寒论-0075_chunk_0655",
+          "title": "伤寒论｜重订通俗伤寒论｜清·俞根",
+          "source_type": "classical_tcm",
+          "source": "https://huggingface.co/datasets/wangekxy/classical-tcm-canon#record=canon-伤寒论-0075",
+          "vector_score": 0.6718524694442749,
+          "bm25_score": null,
+          "fallback_score": 0.4225128281071072,
+          "reranker_model_score": 0.2979561984539032,
+          "rerank_score": 0.3415510188325246,
+          "content_preview": "验。靡不兼风。无风入。但作眩。不作痛也。且多是风毒。傍阻于髓海之旁。 侵入于脑膜孙络。脑系通目。目系入脑。故病之去路。多从目出而解。不解则伤目。目盲则头风顿愈。历验不爽。予治偏头风痛。每用淡婆婆根汤。（淡婆婆根三钱、明天麻、蔓荆子各钱半、滁菊花、白芷各一钱、川芎、当归、木贼草各七分、小黑豆百粒、考淡婆婆、即俗呼淡亲家母、味淡性平、草药肆购之。）初起屡效。 外"
+        }
+      ]
+    },
+    {
+      "question": "我头痛还恶心，可能是什么问题？",
+      "search_scope": "all",
+      "latency_seconds": 38.5559,
+      "reranker_status": "ready",
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "182_chunk_0001",
+          "title": "中医问答系统",
+          "source_type": "teacher_qa",
+          "source": "中医问答系统.json",
+          "vector_score": 0.6937676072120667,
+          "bm25_score": null,
+          "fallback_score": 0.8184073123885734,
+          "reranker_model_score": 0.05208754912018776,
+          "rerank_score": 0.32029946626412276,
+          "content_preview": "黄帝说：有人患头痛已经多年不愈这是怎麽得的？叫做什麽病呢？岐伯说：此人当受过严重的寒邪侵犯，寒气向内侵入骨髓，脑为髓海，寒气由骨髓上逆于脑，所以使人头痛，齿为骨之余，故牙齿也痛，病由寒邪上逆所致，所以病名叫做“厥逆”。黄帝说：好。"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "11306_chunk_0001",
+          "title": "中医问答系统",
+          "source_type": "teacher_qa",
+          "source": "中医问答系统.json",
+          "vector_score": null,
+          "bm25_score": 18.32097794169909,
+          "fallback_score": 0.7873542075366362,
+          "reranker_model_score": 0.0003251545422244817,
+          "rerank_score": 0.27578532309026854,
+          "content_preview": "文章来源：微信公众号“KK健康”你出现过嘴巴发苦的情况吗？那真是吃嘛嘛不香，身体倍儿虚，甚至让人开始怀疑人生…要说嘴巴发苦的危害，其实可大可小。除了食物串味，也有可能是疾病所致。口腔疾病（感染或口臭等问题）会影响我们的味觉，糖尿病、肝肾疾病等也可能诱发味觉异常。另外，神经受损和口干舌燥等问题，也会导致嘴巴发苦的情况发生。日常生活需注意口腔卫生，养成良好的饮食"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "18921_chunk_0001",
+          "title": "中医问答系统",
+          "source_type": "teacher_qa",
+          "source": "中医问答系统.json",
+          "vector_score": null,
+          "bm25_score": 15.97004343900583,
+          "fallback_score": 0.749579532389578,
+          "reranker_model_score": 0.007353424560278654,
+          "rerank_score": 0.2671325623005334,
+          "content_preview": "心脑血管病是糖尿病患者的常见并发症，据美国心脏协会估算，在糖尿病患者，尤其是2型糖尿病患者的死亡因素中，有23至34与冠心病和中风有关。糖尿病患者为什么会得心脑血管病？美国糖尿病协会内分泌代谢病专家布鲁尼尔达·纳扎里奥博士介绍，2型糖尿病和冠心病、中风等心脑血管病都属于生活方式病，患者在确诊糖尿病之前，很多已经存在血脂异常和（或）高血压，这些都是动脉粥样硬化"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "13320_chunk_0001",
+          "title": "中医问答系统",
+          "source_type": "teacher_qa",
+          "source": "中医问答系统.json",
+          "vector_score": null,
+          "bm25_score": 16.731101270285798,
+          "fallback_score": 0.7582449889413427,
+          "reranker_model_score": 3.232813105569221e-05,
+          "rerank_score": 0.26540675941465613,
+          "content_preview": "有网友问，女儿16岁，159厘米高，67公斤重，总是怕冷，问能吃点什么补养一下？很显然，这是个舐犊情深的母亲，类似的问题我常被问到，一般来说，我都不会给什么方子，因为这个年纪和她出现的问题，远没有到需要吃药纠正的程度。问题的出现只有两个，一个是缺觉，一个是缺练，这是现在学生的通病。家长如果想通了这个，就会敦促孩子改变习惯，体质也就提高了。中医讲，脾主肌肉，脾"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "19011_chunk_0001",
+          "title": "中医问答系统",
+          "source_type": "teacher_qa",
+          "source": "中医问答系统.json",
+          "vector_score": null,
+          "bm25_score": 16.25529326165163,
+          "fallback_score": 0.7486691281077917,
+          "reranker_model_score": 0.0003860952565446496,
+          "rerank_score": 0.2622851567544811,
+          "content_preview": "江西读者小沫：我和老公结婚不到一年，最近吵架的频率越来越高了。恋爱时，我无论在他面前说什么，他都不会生气，现在有些话题只要我一提，他就会大发雷霆。请问为什么一些话老公听不得呢？著名情感作家、婚恋情感问题咨询师张敏答：男女结婚过日子，跟恋爱时肯定有些不一样。整日生活在一起，要想和谐共处，必须明白哪些话题不能碰。对已婚男人来说，主要有以下一些他们最在意的事情，老"
+        }
+      ]
+    }
+  ]
+}

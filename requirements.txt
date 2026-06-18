@@ -1,0 +1,17 @@
+# Keep the CUDA-enabled PyTorch already installed in the imageprocessing environment.
+torch>=2.1,<3
+transformers>=4.46,<4.47
+sentencepiece>=0.2,<1
+sentence-transformers>=3.3,<3.4
+accelerate>=0.34,<0.35
+faiss-cpu>=1.8,<2
+streamlit>=1.35,<1.59
+pandas>=2.2,<2.3
+numpy>=1.26,<2
+scikit-learn>=1.5,<1.6
+tqdm>=4.66,<5
+jieba>=0.42.1,<1
+pytest>=8.0,<9
+huggingface-hub>=0.25,<2
+pyarrow>=16,<17
+requests>=2.31,<3

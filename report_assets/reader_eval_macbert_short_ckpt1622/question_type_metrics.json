@@ -1,0 +1,26 @@
+{
+  "short_answer": {
+    "sample_count": 866,
+    "EM": 0.143187,
+    "normalized_EM": 0.162818,
+    "contains_match": 0.789838,
+    "character_precision": 0.834927,
+    "character_recall": 0.453564,
+    "character_F1": 0.512066,
+    "average_confidence": 0.140783,
+    "average_expected_length": 27.767898,
+    "average_prediction_length": 9.174365
+  },
+  "other": {
+    "sample_count": 186,
+    "EM": 0.155914,
+    "normalized_EM": 0.172043,
+    "contains_match": 0.860215,
+    "character_precision": 0.844236,
+    "character_recall": 0.51237,
+    "character_F1": 0.563802,
+    "average_confidence": 0.133763,
+    "average_expected_length": 25.424731,
+    "average_prediction_length": 9.704301
+  }
+}

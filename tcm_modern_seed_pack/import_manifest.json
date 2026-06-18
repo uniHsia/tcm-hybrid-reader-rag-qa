@@ -1,0 +1,29 @@
+{
+  "name": "modern_tcm_public_medical_seed_pack",
+  "version": "v1.0",
+  "created_at": "2026-06-15T14:33:27.756256",
+  "counts": {
+    "modern_tcm": 180,
+    "public_medical": 30,
+    "total": 210
+  },
+  "files": [
+    "modern_tcm_seed.json",
+    "public_medical_safety_seed.json",
+    "rag_seed_corpus_modern_tcm_public_medical.json",
+    "dataset_summary.csv",
+    "DATASET_README.md"
+  ],
+  "source_refs_used": {
+    "四君子汤": "https://www.srmyy.com/zykp/index.php?a=show&id=208&m=pharmacy",
+    "六味地黄丸": "https://zyj.beijing.gov.cn/ylfw/ysbj/201912/t20191223_1412124.html",
+    "逍遥散": "https://health.iqilu.com/jkkp/zhongyi/2019/1115/4376981.shtml",
+    "体质辨识": "https://njszyy.cn/news/detail.aspx?mt=7975&mtt=3",
+    "偏头痛WHO": "https://www.who.int/zh/news-room/fact-sheets/detail/headache-disorders",
+    "偏头痛Mayo": "https://www.mayoclinic.org/zh-hans/diseases-conditions/migraine-headache/symptoms-causes/syc-20360201",
+    "头痛急诊Mayo": "https://www.mayoclinic.org/symptoms/headache/basics/when-to-see-doctor/sym-20050800",
+    "草药相互作用NCCIH": "https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions",
+    "中医安全NCCIH": "https://www.nccih.nih.gov/health/traditional-chinese-medicine-what-you-need-to-know"
+  },
+  "hash_sha256_combined": "5c8464de1fdf5c21db3b84e9346658027ff8bbcabcf486912c3347983829096e"
+}

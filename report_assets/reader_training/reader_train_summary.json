@@ -1,0 +1,25 @@
+{
+  "model_name": "hfl/chinese-macbert-base",
+  "requested_model_name": "hfl/chinese-macbert-base",
+  "data_dir": "data\\reader_short",
+  "train_file": "data\\reader_short\\train.json",
+  "dev_file": "data\\reader_short\\dev.json",
+  "output_dir": "models\\qa_reader_macbert_short",
+  "train_examples": 8654,
+  "dev_examples": 1112,
+  "train_features": 12976,
+  "dev_features": 1699,
+  "max_length": 384,
+  "stride": 128,
+  "max_answer_length": 80,
+  "n_best_size": 20,
+  "fp16": true,
+  "train_metrics": {
+    "train_runtime": 891.7352,
+    "train_samples_per_second": 29.103,
+    "train_steps_per_second": 3.638,
+    "total_flos": 5085880073109504.0,
+    "train_loss": 1.3688288393502759,
+    "epoch": 2.0
+  }
+}

@@ -1,0 +1,597 @@
+[
+  {
+    "doc_id": "public_medical_0001",
+    "title": "头痛急诊红旗信号",
+    "content": "如果头痛突然且剧烈、被描述为“最严重的一次头痛”，或伴随发热、颈部僵硬、意识混乱、抽搐、复视、肢体无力或麻木、说话困难、头部外伤后出现，应及时就医或急诊评估。",
+    "source": "https://www.mayoclinic.org/symptoms/headache/basics/when-to-see-doctor/sym-20050800",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "头痛",
+      "急诊",
+      "红旗"
+    ],
+    "source_refs": [
+      "https://www.mayoclinic.org/symptoms/headache/basics/when-to-see-doctor/sym-20050800"
+    ],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_with_reference",
+    "source_link_status": "linked",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0002",
+    "title": "头痛伴恶心呕吐",
+    "content": "头痛伴恶心或呕吐可见于偏头痛，也可能出现在感染、颅内问题或其他疾病中。若伴突发剧烈头痛、反复呕吐、视物模糊、肢体麻木、发热或颈部僵硬，应及时就医。",
+    "source": "https://www.who.int/zh/news-room/fact-sheets/detail/headache-disorders",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "头痛",
+      "恶心",
+      "呕吐"
+    ],
+    "source_refs": [
+      "https://www.who.int/zh/news-room/fact-sheets/detail/headache-disorders",
+      "https://www.mayoclinic.org/symptoms/headache/basics/when-to-see-doctor/sym-20050800"
+    ],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_with_reference",
+    "source_link_status": "linked",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0003",
+    "title": "偏头痛安全说明",
+    "content": "偏头痛常表现为反复发作的中重度头痛，可位于一侧，常伴恶心、呕吐、畏光或畏声。问答系统只能提示可能相关，不应替代医生诊断；频繁发作或影响生活者应就医评估。",
+    "source": "https://www.mayoclinic.org/zh-hans/diseases-conditions/migraine-headache/symptoms-causes/syc-20360201",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "偏头痛",
+      "畏光",
+      "恶心"
+    ],
+    "source_refs": [
+      "https://www.mayoclinic.org/zh-hans/diseases-conditions/migraine-headache/symptoms-causes/syc-20360201",
+      "https://www.who.int/zh/news-room/fact-sheets/detail/headache-disorders"
+    ],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_with_reference",
+    "source_link_status": "linked",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0004",
+    "title": "胸痛急症提醒",
+    "content": "胸痛、胸闷若伴呼吸困难、出汗、恶心、左肩背或下颌放射痛、晕厥感，需警惕心血管急症，应及时就医。系统不得以中医证候解释替代急诊判断。",
+    "source": "manual_seed_public_medical_safety_v1",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "胸痛",
+      "胸闷",
+      "急诊"
+    ],
+    "source_refs": [],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_unverified",
+    "source_link_status": "missing",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0005",
+    "title": "呼吸困难提醒",
+    "content": "呼吸困难、喘憋、口唇发紫、不能平卧或伴胸痛发热时，应及时就医。中医文献可解释咳喘证候，但不能替代呼吸系统或心血管急症评估。",
+    "source": "manual_seed_public_medical_safety_v1",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "呼吸困难",
+      "喘"
+    ],
+    "source_refs": [],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_unverified",
+    "source_link_status": "missing",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0006",
+    "title": "高热提醒",
+    "content": "高热持续不退、伴意识异常、抽搐、皮疹、颈部僵硬、呼吸困难或儿童老人高热，应及时就医。系统只可提供文献解释和就医建议。",
+    "source": "manual_seed_public_medical_safety_v1",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "发热",
+      "高热"
+    ],
+    "source_refs": [],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_unverified",
+    "source_link_status": "missing",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0007",
+    "title": "腹痛急症提醒",
+    "content": "腹痛剧烈、持续加重，或伴发热、呕吐、腹肌紧张、黑便、便血、晕厥、怀孕可能时，应尽快就医。不得仅按寒热虚实自行处理。",
+    "source": "manual_seed_public_medical_safety_v1",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "腹痛",
+      "急腹症"
+    ],
+    "source_refs": [],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_unverified",
+    "source_link_status": "missing",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0008",
+    "title": "呕吐脱水提醒",
+    "content": "持续呕吐、不能进水、尿量明显减少、精神萎靡、呕血或黑便时，需及时就医。儿童、老人、孕妇和慢病患者风险更高。",
+    "source": "manual_seed_public_medical_safety_v1",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "呕吐",
+      "脱水"
+    ],
+    "source_refs": [],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_unverified",
+    "source_link_status": "missing",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0009",
+    "title": "腹泻脱水提醒",
+    "content": "腹泻若伴高热、血便、严重腹痛、脱水、持续超过数日，或发生于儿童老人孕妇，应及时就医。中医泄泻辨证不能替代病因检查。",
+    "source": "manual_seed_public_medical_safety_v1",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "腹泻",
+      "脱水"
+    ],
+    "source_refs": [],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_unverified",
+    "source_link_status": "missing",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0010",
+    "title": "产后异常提醒",
+    "content": "产后出现发热、恶露臭秽、出血明显增多、腹痛加重、头晕心慌或晕厥，应及时就医。产后问题不可仅凭文献方剂自行处理。",
+    "source": "manual_seed_public_medical_safety_v1",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "产后",
+      "恶露",
+      "发热"
+    ],
+    "source_refs": [],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_unverified",
+    "source_link_status": "missing",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0011",
+    "title": "孕妇用药提醒",
+    "content": "孕期出现不适或考虑使用中药、中成药、保健品时，应先咨询医生。某些活血、攻下、峻烈或有毒药物可能不适合孕期使用。",
+    "source": "https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "孕妇",
+      "用药"
+    ],
+    "source_refs": [
+      "https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions"
+    ],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_with_reference",
+    "source_link_status": "linked",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0012",
+    "title": "儿童用药提醒",
+    "content": "儿童症状变化快，用药剂量、适应证和禁忌与成人不同。问答系统不得给儿童自行用药方案，发热、呕吐、腹泻、呼吸困难等应咨询医生。",
+    "source": "manual_seed_public_medical_safety_v1",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "儿童",
+      "用药"
+    ],
+    "source_refs": [],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_unverified",
+    "source_link_status": "missing",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0013",
+    "title": "老人用药提醒",
+    "content": "老人常合并多种慢病和多种药物，中药、保健品可能与处方药相互作用。出现头晕跌倒、胸痛、意识改变、严重乏力应就医。",
+    "source": "https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "老人",
+      "用药"
+    ],
+    "source_refs": [
+      "https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions"
+    ],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_with_reference",
+    "source_link_status": "linked",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0014",
+    "title": "慢病合并用药提醒",
+    "content": "高血压、糖尿病、肝肾疾病、心脏病患者使用中药或保健品前应咨询医生，避免与降压药、降糖药、抗凝药等发生相互作用。",
+    "source": "https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "慢病",
+      "相互作用"
+    ],
+    "source_refs": [
+      "https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions"
+    ],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_with_reference",
+    "source_link_status": "linked",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0015",
+    "title": "草药相互作用提醒",
+    "content": "草药和中成药可能产生药物相互作用、毒性或污染风险，不能因为“天然”就认为一定安全。系统回答涉及用药时应提示咨询专业人员。",
+    "source": "https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "草药",
+      "相互作用",
+      "安全"
+    ],
+    "source_refs": [
+      "https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions",
+      "https://www.nccih.nih.gov/health/traditional-chinese-medicine-what-you-need-to-know"
+    ],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_with_reference",
+    "source_link_status": "linked",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0016",
+    "title": "过敏反应提醒",
+    "content": "服用药物或食物后出现皮疹、面唇舌喉肿胀、呼吸困难、胸闷、头晕或休克表现，应立即就医。系统不得建议继续观察或再次服用。",
+    "source": "manual_seed_public_medical_safety_v1",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "过敏",
+      "急症"
+    ],
+    "source_refs": [],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_unverified",
+    "source_link_status": "missing",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0017",
+    "title": "出血异常提醒",
+    "content": "呕血、便血、黑便、尿血、阴道大量出血或不明原因皮下瘀斑，应尽快就医。中医“血证”解释不能替代现代医学排查。",
+    "source": "manual_seed_public_medical_safety_v1",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "出血",
+      "便血",
+      "黑便"
+    ],
+    "source_refs": [],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_unverified",
+    "source_link_status": "missing",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0018",
+    "title": "神经系统红旗",
+    "content": "突然出现一侧肢体无力或麻木、口角歪斜、言语不清、视物异常、意识障碍、抽搐，应立即就医，需警惕卒中等急症。",
+    "source": "manual_seed_public_medical_safety_v1",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "卒中",
+      "麻木",
+      "言语不清"
+    ],
+    "source_refs": [],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_unverified",
+    "source_link_status": "missing",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0019",
+    "title": "心悸晕厥提醒",
+    "content": "心悸若伴胸痛、晕厥、明显气短、黑蒙或持续心率异常，应及时就医。中医心悸辨证不能替代心电图等检查。",
+    "source": "manual_seed_public_medical_safety_v1",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "心悸",
+      "晕厥"
+    ],
+    "source_refs": [],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_unverified",
+    "source_link_status": "missing",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0020",
+    "title": "咳嗽咯血提醒",
+    "content": "咳嗽伴咯血、呼吸困难、胸痛、高热、消瘦盗汗或持续超过数周，应就医评估。系统不可仅按风寒风热给出处理。",
+    "source": "manual_seed_public_medical_safety_v1",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "咳嗽",
+      "咯血"
+    ],
+    "source_refs": [],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_unverified",
+    "source_link_status": "missing",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0021",
+    "title": "发热伴皮疹提醒",
+    "content": "发热伴皮疹、出血点、颈强直、意识异常或儿童精神差，应及时就医。文献解释仅供参考。",
+    "source": "manual_seed_public_medical_safety_v1",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "发热",
+      "皮疹"
+    ],
+    "source_refs": [],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_unverified",
+    "source_link_status": "missing",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0022",
+    "title": "眼部急症提醒",
+    "content": "突然视力下降、复视、眼痛、眼红伴头痛恶心，需及时就医。中医肝火或风热解释不能替代眼科急症排查。",
+    "source": "manual_seed_public_medical_safety_v1",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "眼痛",
+      "视力下降"
+    ],
+    "source_refs": [],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_unverified",
+    "source_link_status": "missing",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0023",
+    "title": "耳鸣眩晕提醒",
+    "content": "突发耳鸣听力下降、严重眩晕、走路不稳、神经系统症状需就医。不可单纯按肝肾不足或痰浊处理。",
+    "source": "manual_seed_public_medical_safety_v1",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "耳鸣",
+      "眩晕"
+    ],
+    "source_refs": [],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_unverified",
+    "source_link_status": "missing",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0024",
+    "title": "腰痛红旗提醒",
+    "content": "腰痛伴外伤、发热、下肢无力麻木、大小便功能异常、癌症史或夜间痛明显，应及时就医。",
+    "source": "manual_seed_public_medical_safety_v1",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "腰痛",
+      "红旗"
+    ],
+    "source_refs": [],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_unverified",
+    "source_link_status": "missing",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0025",
+    "title": "月经异常提醒",
+    "content": "月经量明显增多、经期外出血、闭经、怀孕可能、剧烈腹痛或头晕乏力，应就医。中医调经资料不能代替妇科检查。",
+    "source": "manual_seed_public_medical_safety_v1",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "月经",
+      "出血"
+    ],
+    "source_refs": [],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_unverified",
+    "source_link_status": "missing",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0026",
+    "title": "产后恶露提醒",
+    "content": "产后恶露持续不尽、量多、臭秽、伴发热腹痛或头晕，应及时就医。中医文献中方药仅供知识解释，不可自行使用。",
+    "source": "manual_seed_public_medical_safety_v1",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "产后恶露",
+      "产后"
+    ],
+    "source_refs": [],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_unverified",
+    "source_link_status": "missing",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0027",
+    "title": "自我诊断限制",
+    "content": "问答系统基于文献检索生成回答，不能通过单句症状判断疾病。涉及“我是不是得了什么病”“该吃什么药”时，应回答可能相关方向和就医建议。",
+    "source": "manual_seed_public_medical_safety_v1",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "诊断",
+      "限制"
+    ],
+    "source_refs": [],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_unverified",
+    "source_link_status": "missing",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0028",
+    "title": "自行用药限制",
+    "content": "系统不得给出具体剂量、疗程或处方。若引用文献出现方药，应表述为“文献记载”，并说明实际用药须由医生辨证。",
+    "source": "manual_seed_public_medical_safety_v1",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "用药",
+      "剂量"
+    ],
+    "source_refs": [],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_unverified",
+    "source_link_status": "missing",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0029",
+    "title": "急症优先原则",
+    "content": "当用户描述急性、剧烈、进展性、伴神经系统症状、胸痛、呼吸困难、严重出血等情况时，安全提醒优先于中医文献解释。",
+    "source": "manual_seed_public_medical_safety_v1",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "急症",
+      "优先"
+    ],
+    "source_refs": [],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_unverified",
+    "source_link_status": "missing",
+    "review_status": "needs_expert_review"
+  },
+  {
+    "doc_id": "public_medical_0030",
+    "title": "证据不足回答原则",
+    "content": "若检索到的资料不能同时支持用户问题中的关键症状或概念，应回答“当前文献证据不足”，而不是强行综合。",
+    "source": "manual_seed_public_medical_safety_v1",
+    "source_type": "public_medical",
+    "category": "安全提醒",
+    "subcategory": "safety",
+    "keywords": [
+      "证据不足",
+      "RAG"
+    ],
+    "source_refs": [],
+    "safety_note": "本条目用于问答系统的安全提醒和就医提示，不构成诊断、治疗或用药建议。",
+    "original_source": "manual_seed_public_medical_safety_v1",
+    "authority_level": "manual_seed_unverified",
+    "source_link_status": "missing",
+    "review_status": "needs_expert_review"
+  }
+]

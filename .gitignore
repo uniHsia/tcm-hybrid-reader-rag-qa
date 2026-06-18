@@ -1,0 +1,36 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+
+# Virtual environments and IDE files
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Secrets
+.env
+.env.*
+*.key
+
+# Logs and runtime outputs
+logs/
+*.log
+
+# Model weights are intentionally not uploaded to GitHub.
+# Rebuild or download them following README.md.
+models/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# Local temporary files
+*.tmp
+*.bak
+~$*
+
